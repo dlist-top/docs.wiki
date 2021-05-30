@@ -1,4 +1,4 @@
 Here you can find definitions of some non obvious words we use.
 
-## Glossary
+## Common terms
 * **Entity** - anything that's listed, such as Bot or Server
