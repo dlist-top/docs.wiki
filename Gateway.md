@@ -4,5 +4,5 @@ DList.top gateway allows you to receive event whenever someone votes or rates yo
 ## Get started
 The easiest way to get started is to use one of the [client libraries](Client-libraries).
 
-## Connecting to the gateway by yourself
+## Connect to the gateway by yourself
 TODO
