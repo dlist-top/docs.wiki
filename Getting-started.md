@@ -7,4 +7,4 @@ To gain access to our APIs, first get your token.
 * Copy the token and save it for future use.
 
 ## Use a library
-You can find a list of libraries for multiple programming languages [here](Client-libraries).
+You can find a list of libraries for multiple languages [here](Client-libraries).
