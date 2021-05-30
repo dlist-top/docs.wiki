@@ -1,3 +1,6 @@
 Welcome to the official [dlist.top](https://dlist.top) docs!
 
-**[Get started here](Getting-started)**
+
+* **[List of common terms](Glossary)**
+
+* **[Get started here](Getting-started)**
