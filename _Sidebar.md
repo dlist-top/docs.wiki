@@ -1,4 +1,4 @@
-# Navigation
+# DList.top docs
 
 [Home](https://github.com/dlist-top/docs/wiki)
 
