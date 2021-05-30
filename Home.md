@@ -1,3 +1,3 @@
-# Welcome to the official [dlist.top](https://dlist.top) docs!
+Welcome to the official [dlist.top](https://dlist.top) docs!
 
-**[Get started!](Getting-started)**
+**[Get started here](Getting-started)**
