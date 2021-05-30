@@ -1,0 +1,1 @@
+* **Entity** - anything that's listed, such as Bot or Server
