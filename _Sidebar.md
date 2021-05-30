@@ -4,4 +4,6 @@
 
 [Getting started](Getting-started)
 
+[Client libraries](Client-libraries)
+
 [Gateway](Gateway)
