@@ -8,3 +8,6 @@ To gain access to our APIs, first get your token.
 
 ## Use a library
 You can find a list of libraries for multiple languages [here](Client-libraries).
+
+## Or connect to the gateway by yourself
+[See here](Gateway)
