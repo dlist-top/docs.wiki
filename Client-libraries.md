@@ -4,6 +4,6 @@ We provide official Gateway clients for:
  * [Python](https://github.com/dlist-top/client-py)
  * [Go](https://github.com/dlist-top/client-go)
  * [C#](https://github.com/dlist-top/client-cs)
- * [Rust](https://github.com/dlist-top/client-rs).
+ * [Rust](https://github.com/dlist-top/client-rs)
 
 Want to get your unofficial client listed here? [Please create an issue](https://github.com/dlist-top/docs/issues).
