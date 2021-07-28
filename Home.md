@@ -7,5 +7,5 @@ Welcome to the official [dlist.top](https://dlist.top) docs!
 
 ## Why would you want to integrate with DList.top?
 
-* Receive event whenever someone votes for your Entity
+* Receive events whenever someone votes or rates your Entity - this allows you to give perks for your voters
 * For bots: Uptime monitoring (WIP)
